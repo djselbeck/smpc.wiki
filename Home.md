@@ -12,6 +12,10 @@ Features:
 - multiple server profiles
 - output control
 
+Screenshots:
+[Link](https://sourceforge.net/projects/smpc/?source=navbar)
+
+
 Changelog & binary download:
 
 
