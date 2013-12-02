@@ -11,3 +11,14 @@ Features:
 - basic playlist control
 - multiple server profiles
 - output control
+
+Changelog & binary download:
+
+
+1.0.0:
+- First version
+- Feature complete
+
+Download URL:
+http://sourceforge.net/projects/smpc/files/harbour-smpc-1.0.0-1.armv7hl.rpm/download
+
