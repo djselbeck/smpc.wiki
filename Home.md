@@ -18,6 +18,10 @@ Screenshots:
 
 Changelog & binary download:
 
+1.0.3:
+- Many performance improvements
+- lots of crash fixes
+- gui refinements
 
 1.0.0:
 - First version
