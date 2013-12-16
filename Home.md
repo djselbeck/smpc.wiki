@@ -23,10 +23,12 @@ Changelog & binary download:
 - lots of crash fixes
 - gui refinements
 
+Download URL:
+http://sourceforge.net/projects/smpc/files/harbour-smpc-1.0.3-1.armv7hl.rpm/download
+
 1.0.0:
 - First version
 - Feature complete
 
 Download URL:
 http://sourceforge.net/projects/smpc/files/harbour-smpc-1.0.0-1.armv7hl.rpm/download
-
