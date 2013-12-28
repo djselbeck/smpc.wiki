@@ -18,6 +18,12 @@ Screenshots:
 
 Changelog & binary download:
 
+1.0.4:
+- Gui improvements
+
+http://sourceforge.net/projects/smpc/files/harbour-smpc-1.0.4-1.armv7hl.rpm/download
+
+
 1.0.3:
 - Many performance improvements
 - lots of crash fixes
