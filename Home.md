@@ -18,6 +18,12 @@ Screenshots:
 
 Changelog & binary download:
 
+1.0.6:
+- Hot fix, volume slider syncronization
+- show "not playing" when stopped in docked panel 
+
+Download URL: http://sourceforge.net/projects/smpc/files/harbour-smpc-1.0.6-1.armv7hl.rpm/download 
+
 1.0.5:
 - Stop button :P
 - Overflow controls
